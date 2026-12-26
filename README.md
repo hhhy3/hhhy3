@@ -19,11 +19,15 @@
 <h1 align="center">🎀 你干嘛哎哟～ 🎀</h1>
 
 <p align="center">
-  <img src="./assets/hello-kitty.svg" width="120" alt="Hello Kitty" />
-  <img src="./assets/hello-kitty.svg" width="120" alt="Hello Kitty" />
-  <img src="./assets/hello-kitty.svg" width="120" alt="Hello Kitty" />
-  <img src="./assets/hello-kitty.svg" width="120" alt="Hello Kitty" />
-  <img src="./assets/hello-kitty.svg" width="120" alt="Hello Kitty" />
+  <img src="./assets/avatar.jpg" width="200" alt="hhhy3 的头像" />
+</p>
+
+<p align="center">
+  <img src="./assets/hello-kitty.svg" width="72" alt="Hello Kitty" />
+  <img src="./assets/hello-kitty.svg" width="72" alt="Hello Kitty" />
+  <img src="./assets/hello-kitty.svg" width="72" alt="Hello Kitty" />
+  <img src="./assets/hello-kitty.svg" width="72" alt="Hello Kitty" />
+  <img src="./assets/hello-kitty.svg" width="72" alt="Hello Kitty" />
 </p>
 
 ## 🎀 关于我
