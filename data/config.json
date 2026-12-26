@@ -1,0 +1,127 @@
+{
+  "user": "hhhy3",
+  "name": "heq1123_",
+  "timezone": "Asia/Shanghai",
+  "taglineZh": "你干嘛哎哟～",
+  "taglineEn": "What are you doing~",
+  "motto": {
+    "text": "Ancora imparo.",
+    "zh": "我仍在学习。"
+  },
+  "site": {
+    "url": "https://github.com/hhhy3",
+    "label": "github.com/hhhy3"
+  },
+  "portrait": {
+    "file": "portrait.jpg",
+    "w": 1600,
+    "h": 681,
+    "alt": "hhhy3 — 屏幕前的黑白毛绒玩偶",
+    "caption": "the author, at home"
+  },
+  "now": {
+    "zh": "",
+    "en": "",
+    "autoZh": "最近在改 {repo}。",
+    "autoEn": "Lately: working on {repo}."
+  },
+  "stars": {
+    "caption": "stars on GitHub"
+  },
+  "labels": {
+    "works": {
+      "zh": "我的作品",
+      "en": "my works"
+    },
+    "year": {
+      "zh": "这一年",
+      "en": "the past year"
+    },
+    "more": "还有",
+    "merged": "all merged PRs",
+    "photos": {
+      "zh": "定格下的时间",
+      "en": "time, held still"
+    }
+  },
+  "roles": {
+    "author": {
+      "zh": "我的仓库",
+      "en": "my repo"
+    },
+    "contributor": {
+      "zh": "贡献 {n} 个 PR",
+      "en": "{n} PRs merged"
+    }
+  },
+  "year": {
+    "zh": "一共 {contributions} 次贡献。",
+    "en": "{contributions} contributions in all."
+  },
+  "milestone": "{name} 开坑",
+  "footer": {
+    "quote": "你干嘛哎哟～",
+    "caption": "OPEN SOURCE © {year}",
+    "seal": "猫"
+  },
+  "mascots": {
+    "repo": "hhhy3/chromix",
+    "whale": {
+      "frames": "assets/deepy/frames.json",
+      "play": [
+        "idle",
+        "idle",
+        "idle-spout"
+      ],
+      "night": [
+        "sleeping"
+      ]
+    },
+    "girl": {
+      "frames": "assets/whaleGirl/frames.json",
+      "images": "assets/whaleGirl/img",
+      "grid": [
+        69,
+        66
+      ],
+      "play": [
+        "idle"
+      ],
+      "night": [
+        "sleeping"
+      ]
+    }
+  },
+  "works": [
+    {
+      "repo": "hhhy3/chromix",
+      "zh": "给原版 Android Chrome 带来油猴脚本、广告拦截、下载增强等功能的 LSPosed 模块。",
+      "en": "An LSPosed module that brings userscripts, ad blocking and download boosts to stock Android Chrome."
+    },
+    {
+      "repo": "hhhy3/astrbot-for-android",
+      "zh": "在 Android 手机上本地部署和管理 AstrBot，无需 Root。",
+      "en": "Run and manage AstrBot locally on your Android phone, no root required."
+    },
+    {
+      "repo": "hhhy3/OnePlus-Actions",
+      "zh": "用 GitHub Actions 为一加 5.10~6.6 系编译 KernelSU / SukiSU Ultra / SUSFS 的 GKI 内核。",
+      "en": "Build KernelSU / SukiSU Ultra / SUSFS GKI kernels for OnePlus 5.10–6.6 with GitHub Actions."
+    },
+    {
+      "repo": "hhhy3/Action-Build",
+      "zh": "编译一加 SukiSU Ultra KPM + VFS + LZ4KD 内核。",
+      "en": "Build a OnePlus SukiSU Ultra KPM + VFS + LZ4KD kernel."
+    }
+  ],
+  "more": [
+    "pugyy/dxkjailbreak-go",
+    "NANA7MI0/dsh-purge-go",
+    "ccch1mneyyy/dsh-Go",
+    "melvincarroz/ios-hyper",
+    "HdShare/WAuxiliary_Public",
+    "parallelcc/MiCTS",
+    "sidex15/susfs4ksu-module",
+    "KernelSU-Next/KernelSU-Next"
+  ]
+}
