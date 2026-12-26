@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-label="hhhy3 — Android · Kernel · Automation">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0d1117"/>
+      <stop offset="0.55" stop-color="#111a2e"/>
+      <stop offset="1" stop-color="#1a1b27"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#58a6ff"/>
+      <stop offset="0.5" stop-color="#a371f7"/>
+      <stop offset="1" stop-color="#58a6ff"/>
+    </linearGradient>
+    <pattern id="grid" width="44" height="44" patternUnits="userSpaceOnUse">
+      <path d="M 44 0 H 0 V 44" fill="none" stroke="#30363d" stroke-width="1" stroke-opacity="0.35"/>
+    </pattern>
+    <filter id="glow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="70"/>
+    </filter>
+    <clipPath id="clip">
+      <rect width="1200" height="320" rx="24"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#clip)">
+    <rect width="1200" height="320" fill="url(#bg)"/>
+    <rect width="1200" height="320" fill="url(#grid)"/>
+
+    <circle cx="980" cy="90" r="170" fill="#58a6ff" opacity="0.15" filter="url(#glow)">
+      <animate attributeName="cy" values="90;130;90" dur="9s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="1090" cy="250" r="140" fill="#a371f7" opacity="0.14" filter="url(#glow)">
+      <animate attributeName="cy" values="250;210;250" dur="11s" repeatCount="indefinite"/>
+    </circle>
+
+    <text x="64" y="64" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="18" fill="#8b949e"><tspan fill="#3fb950">●</tspan> hello, world</text>
+
+    <text x="64" y="164" font-family="Noto Sans CJK SC, Segoe UI, PingFang SC, Microsoft YaHei, sans-serif" font-size="96" font-weight="800" fill="url(#accent)" letter-spacing="2">hhhy3</text>
+    <rect x="368" y="98" width="16" height="70" rx="4" fill="#58a6ff">
+      <animate attributeName="opacity" values="1;0;1" dur="1.1s" repeatCount="indefinite"/>
+    </rect>
+
+    <text x="66" y="216" font-family="Noto Sans CJK SC, Segoe UI, PingFang SC, Microsoft YaHei, sans-serif" font-size="27" fill="#c9d1d9" letter-spacing="4">ANDROID · KERNEL · AUTOMATION</text>
+    <text x="66" y="258" font-family="Noto Sans CJK SC, Segoe UI, PingFang SC, Microsoft YaHei, sans-serif" font-size="21" fill="#8b949e">折腾 Android，从内核到脚本。</text>
+
+    <g transform="translate(780,56)">
+      <rect width="360" height="208" rx="16" fill="#0d1117" fill-opacity="0.82" stroke="#30363d" stroke-width="2"/>
+      <text x="24" y="45" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, Noto Sans CJK SC, monospace" font-size="18" fill="#8b949e">$ whoami</text>
+      <text x="24" y="82" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, Noto Sans CJK SC, monospace" font-size="24" font-weight="700" fill="#58a6ff">hhhy3</text>
+      <text x="24" y="128" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, Noto Sans CJK SC, monospace" font-size="18" fill="#8b949e">$ cat motto.txt</text>
+      <text x="24" y="162" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, Noto Sans CJK SC, monospace" font-size="18" fill="#c9d1d9">stay curious, keep tinkering.</text>
+      <text x="24" y="192" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, Noto Sans CJK SC, monospace" font-size="18" fill="#3fb950">✓ ready</text>
+    </g>
+
+    <circle cx="80" cy="296" r="3" fill="#58a6ff">
+      <animate attributeName="opacity" values="0.2;1;0.2" dur="2.4s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="100" cy="296" r="3" fill="#a371f7">
+      <animate attributeName="opacity" values="1;0.2;1" dur="2.4s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="120" cy="296" r="3" fill="#3fb950">
+      <animate attributeName="opacity" values="0.2;1;0.2" dur="1.8s" repeatCount="indefinite"/>
+    </circle>
+  </g>
+  <rect x="1" y="1" width="1198" height="318" rx="23" fill="none" stroke="#30363d" stroke-width="2"/>
+</svg>
