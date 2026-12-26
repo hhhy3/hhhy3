@@ -16,28 +16,6 @@
 
 </div>
 
-<h1 align="center">🎀 你干嘛哎哟～ 🎀</h1>
-
-<p align="center">
-  <img src="./assets/avatar.jpg" width="200" alt="hhhy3 的头像" />
-</p>
-
-<p align="center">
-  <img src="./assets/hello-kitty.svg" width="72" alt="Hello Kitty" />
-  <img src="./assets/hello-kitty.svg" width="72" alt="Hello Kitty" />
-  <img src="./assets/hello-kitty.svg" width="72" alt="Hello Kitty" />
-  <img src="./assets/hello-kitty.svg" width="72" alt="Hello Kitty" />
-  <img src="./assets/hello-kitty.svg" width="72" alt="Hello Kitty" />
-</p>
-
-## 🎀 关于我
-
-<p align="center"><strong>你干嘛哎哟～</strong></p>
-
-<p align="center">
-  <img src="./assets/hello-kitty-bow.svg" width="110" alt="粉色蝴蝶结" />
-</p>
-
 ## 🍓 我的仓库
 
 | 仓库 | 简介 |
