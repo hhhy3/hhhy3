@@ -19,7 +19,7 @@ const readJson = async (p) => JSON.parse(await readFile(new URL(p, root), 'utf8'
 const cfg = await readJson('data/config.json');
 const stats = await readJson('data/stats.json');
 const signature = await readJson('data/signature.json');
-const mascots = { whale: await readJson('data/mascots/whale.json'), girl: await readJson('data/mascots/girl.json') };
+const mascots = { whale: await readJson('data/mascots/whale.json'), girl: await readJson('data/mascots/girl.json'), bow: await readJson('data/mascots/bow.json') };
 // The GitHub avatar as a data URI, if scripts/fetch.mjs has saved one.
 const avatar = await (async () => {
   for (const [ext, type] of [['jpg', 'jpeg'], ['png', 'png']]) {
@@ -708,9 +708,9 @@ function year(t, mode) {
 function footer(t, mode) {
   const narrow = mode === 'narrow';
   const W = narrow ? 420 : 900;
-  const frames = loop('whale');
+  const frames = loop('bow');
   const s = 1.5, w = frames[0].rows[0].length * s, h = frames[0].rows.length * s, top = 16;
-  const mark = sprite(mascots.whale.palette, frames, { x: (W - w) / 2, y: top, s, id: 'c' });
+  const mark = sprite(mascots.bow.palette, frames, { x: (W - w) / 2, y: top, s, id: 'c' });
   const quoteY = top + h + 58;
   const signW = narrow ? 190 : 220, k = signW / signature.width, signH = signature.height * k;
   const signX = (W - signW) / 2, signY = quoteY + 28;

@@ -9,8 +9,8 @@ export const KAI = `Georgia,'Times New Roman','LXGW WenKai','LXGW WenKai GB','Ka
 
 // Neutral greys that match GitHub's own page, plus a single accent. Backgrounds stay transparent.
 export const THEMES = {
-  light: { text: '#1f2328', sub: '#59636e', muted: '#818b98', line: '#d1d9e0', accent: '#4b6fff' },
-  dark: { text: '#f0f6fc', sub: '#9198a1', muted: '#7d8590', line: '#30363d', accent: '#7c95ff' },
+  light: { text: '#241d21', sub: '#63535a', muted: '#99858d', line: '#e6ccd6', accent: '#d97a9a' },
+  dark: { text: '#f6eef1', sub: '#c2a9b2', muted: '#9b828c', line: '#4a3640', accent: '#f0a6c0' },
 };
 
 // Octicons "star" (MIT), drawn on a 16×16 grid.

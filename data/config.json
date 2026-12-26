@@ -67,23 +67,30 @@
   "mascots": {
     "repo": "hhhy3/chromix",
     "whale": {
-      "frames": "assets/deepy/frames.json",
+      "frames": "data/mascots/whale.json",
       "play": [
-        "idle",
-        "idle",
-        "idle-spout"
+        "idle"
       ],
       "night": [
         "sleeping"
       ]
     },
     "girl": {
-      "frames": "assets/whaleGirl/frames.json",
+      "frames": "data/mascots/girl.json",
       "images": "assets/whaleGirl/img",
       "grid": [
         69,
         66
       ],
+      "play": [
+        "idle"
+      ],
+      "night": [
+        "sleeping"
+      ]
+    },
+    "bow": {
+      "frames": "data/mascots/bow.json",
       "play": [
         "idle"
       ],
