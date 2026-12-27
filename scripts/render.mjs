@@ -209,11 +209,11 @@ const weatherCss = (fall) =>
 function hero(t, mode) {
   const narrow = mode === 'narrow';
   const g = narrow
-    ? { w: 420, pad: 10, face: [34, 42, 22], name: [68, 58, 54], zh: [96, 18.5, 1], en: [119, 14.5], site: [142, 14.5], horizon: 276, girl: 132, whale: 2.25, gap: 8, moon: [84, 178, 15], sunR: 24,
+    ? { w: 420, pad: 10, face: [34, 42, 22], name: [68, 58, 54], zh: [96, 18.5, 1], en: [119, 14.5], site: [142, 14.5], horizon: 276, girl: 132, whale: 67.5, gap: 8, moon: [84, 178, 15], sunR: 24,
         stars: [[16, 160, 2], [30, 238, 2], [176, 250, 2], [132, 232, 2]], clouds: [[146, 148, 3], [22, 208, 2.5]], shoot: [250, 138, -90, 36],
         cetus: [138, 136, 112, 76], boat: 150, drift: 26, birds: [[226, 172, 0.8], [240, 180, 0.6]],
         sky: { x0: 0, x1: 420, y0: 128, count: 9 }, girlRipples: [104, 62], whaleRipples: [56, 30], sunRipples: [34, 18], moonRipples: [26, 14] }
-    : { w: 900, pad: 0, face: [42, 72, 32], name: [94, 98, 78], zh: [154, 23, 2], en: [181, 17], site: [208, 17], horizon: 236, girl: 172, whale: 3, gap: 14, moon: [548, 74, 19], sunR: 30,
+    : { w: 900, pad: 0, face: [42, 72, 32], name: [94, 98, 78], zh: [154, 23, 2], en: [181, 17], site: [208, 17], horizon: 236, girl: 172, whale: 90, gap: 14, moon: [548, 74, 19], sunR: 30,
         stars: [[604, 36, 2], [628, 112, 2], [672, 70, 3], [706, 28, 2], [588, 150, 2], [650, 148, 2], [352, 22, 2]], clouds: [[404, 78, 4], [606, 36, 3]], shoot: [560, 10, -120, 48],
         cetus: [398, 20, 134, 100], boat: 352, drift: 44, birds: [[500, 118, 1], [518, 128, 0.75]],
         sky: { x0: 310, x1: 900, y0: 0, count: 13 }, girlRipples: [150, 104, 62, 28], whaleRipples: [84, 56, 34, 16], sunRipples: [44, 24], moonRipples: [34, 18] };
@@ -229,7 +229,8 @@ function hero(t, mode) {
   const site = cfg.site?.label;
 
   const girlFrames = loop('girl'), whaleFrames = loop('whale');
-  const gs = g.girl / girlFrames[0].rows.length, ws = g.whale;
+  // Both mascot heights are in SVG units, so a taller or shorter sprite keeps the same footprint.
+  const gs = g.girl / girlFrames[0].rows.length, ws = g.whale / whaleFrames[0].rows.length;
   const girlW = girlFrames[0].rows[0].length * gs, whaleW = whaleFrames[0].rows[0].length * ws;
   const girlX = W - pad - 4 - girlW, whaleX = girlX - g.gap - whaleW;
   const girl = sprite(mascots.girl.palette, girlFrames, { x: girlX, y: horizon - g.girl, s: gs, id: 'g' });

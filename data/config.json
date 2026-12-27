@@ -72,21 +72,16 @@
         "idle"
       ],
       "night": [
-        "sleeping"
+        "idle"
       ]
     },
     "girl": {
       "frames": "data/mascots/girl.json",
-      "images": "assets/whaleGirl/img",
-      "grid": [
-        69,
-        66
-      ],
       "play": [
         "idle"
       ],
       "night": [
-        "sleeping"
+        "idle"
       ]
     },
     "bow": {
