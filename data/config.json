@@ -158,14 +158,9 @@
       "en": "Run and manage AstrBot locally on your Android phone, no root required."
     },
     {
-      "repo": "hhhy3/OnePlus-Actions",
-      "zh": "用 GitHub Actions 为一加 5.10~6.6 系编译 KernelSU / SukiSU Ultra / SUSFS 的 GKI 内核。",
-      "en": "Build KernelSU / SukiSU Ultra / SUSFS GKI kernels for OnePlus 5.10–6.6 with GitHub Actions."
-    },
-    {
-      "repo": "hhhy3/Action-Build",
-      "zh": "编译一加 SukiSU Ultra KPM + VFS + LZ4KD 内核。",
-      "en": "Build a OnePlus SukiSU Ultra KPM + VFS + LZ4KD kernel."
+      "repo": "hhhy3/dsh-go-local-dream",
+      "zh": "DSH Go 原生插件：把 Local Dream 的本地生图能力接入聊天，支持全部参数与实时进度。",
+      "en": "A DSH Go native plugin that brings Local Dream's on-device image generation into chat, with live progress."
     }
   ],
   "more": [
