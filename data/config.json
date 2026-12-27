@@ -60,7 +60,7 @@
   },
   "milestone": "{name} 开坑",
   "footer": {
-    "quote": "你干嘛哎哟～",
+    "quote": "我梦见了画，于是画下了梦。",
     "caption": "OPEN SOURCE © {year}",
     "seal": "猫"
   },
@@ -90,7 +90,7 @@
         "idle"
       ],
       "night": [
-        "sleeping"
+        "idle"
       ]
     }
   },
