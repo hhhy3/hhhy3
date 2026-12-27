@@ -14,10 +14,10 @@
   },
   "portrait": {
     "file": "portrait.jpg",
-      "w": 1280,
-      "h": 725,
-      "alt": "樱花树下的少女",
-      "caption": "the author, at home"
+    "w": 1280,
+    "h": 725,
+    "alt": "樱花树下的少女",
+    "caption": "the author, at home"
   },
   "now": {
     "zh": "",
@@ -93,6 +93,58 @@
         "idle"
       ]
     }
+  },
+  "photos": {
+    "caption": "风里的向日葵，雪夜，月光，和画里的少女。",
+    "rows": {
+      "wide": [
+        [0, 4, 1],
+        [2, 3, 5]
+      ],
+      "narrow": [
+        [0, 1],
+        [2, 3],
+        [4, 5]
+      ]
+    },
+    "items": [
+      {
+        "file": "sunflower.jpg",
+        "w": 720,
+        "h": 432,
+        "alt": "A blue-haired girl holding a sunflower"
+      },
+      {
+        "file": "winter.jpg",
+        "w": 720,
+        "h": 412,
+        "alt": "Two friends laughing in the winter lights"
+      },
+      {
+        "file": "sakura.jpg",
+        "w": 720,
+        "h": 478,
+        "alt": "A teal-haired girl among white blossoms"
+      },
+      {
+        "file": "moon.jpg",
+        "w": 720,
+        "h": 493,
+        "alt": "A purple gown beneath the moon"
+      },
+      {
+        "file": "twintails.jpg",
+        "w": 330,
+        "h": 733,
+        "alt": "A twin-tailed girl in the city"
+      },
+      {
+        "file": "sketch.jpg",
+        "w": 420,
+        "h": 420,
+        "alt": "A hand-drawn girl with a butterfly clip"
+      }
+    ]
   },
   "works": [
     {
